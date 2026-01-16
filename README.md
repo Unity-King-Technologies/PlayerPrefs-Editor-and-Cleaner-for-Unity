@@ -57,6 +57,7 @@ A **high-level Editor window** that:
 - Inline editing of values
 - Immediate write-back to PlayerPrefs
 - Safe type validation (int/float/string)
+- Bulk editing with selection checkboxes
 
 ### Safe Deletion
 - Delete single key or multiple selections
@@ -78,6 +79,12 @@ A **high-level Editor window** that:
 - Quick reset for testing
 - Inspect save data without recompiling
 - Supports debugging multiple save states
+- **Innovative Features:**
+  - Export/Import PlayerPrefs to/from JSON for easy sharing and backup
+  - Visual progress bars for numerical values
+  - Bulk operations on selected items
+  - Session-based backups for quick rollback
+  - Auto-refresh for real-time monitoring
 
 ---
 
@@ -183,9 +190,12 @@ Tools → PlayerPrefs Editor & Cleaner
 
 ## Disclaimer
 
-- **Backup your PlayerPrefs before critical deletion** — tool provides optional backup, but accidental loss is possible.
-- Only intended for **development and testing**. Do not use in production builds.
-- Always verify changes before applying to live game data.
+- **Backup your PlayerPrefs before critical deletion** — while the tool provides optional backup and session restore features, accidental loss of data is still possible. Use with caution.
+- Only intended for **development and testing environments**. Do not use this tool in production builds, as it may interfere with live game data.
+- Always verify changes before applying to live game data. The tool includes safety features like confirmations, but user error can still occur.
+- **Innovative features like JSON export/import are provided for convenience**, but ensure JSON data is from trusted sources to avoid data corruption.
+- The tool reads from platform-specific storage (e.g., Windows Registry), which may require appropriate permissions. If issues arise, check your system's security settings.
+- This tool is provided "as is" under the MIT License. Use at your own risk.
 
 ---
 
